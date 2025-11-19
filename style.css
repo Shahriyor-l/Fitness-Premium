@@ -1,0 +1,173 @@
+/* ====== Основные стили ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #111;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.container {
+    display: inline-block;
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ====== Хедер ====== */
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(12px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  color: #00e676;
+  text-decoration: none;
+}
+
+.main-nav a {
+    display: inline-block;
+  margin-left: 25px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.main-nav a:hover {
+  color: #00e676;
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-inner h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-shadow: 0 0 15px #000;
+}
+
+.hero-inner p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 20px auto;
+  text-shadow: 0 0 10px #000;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  margin-top: 10px;
+  background: #00e676;
+  color: #111;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00c864;
+}
+
+/* ====== Sections ====== */
+.section {
+  padding: 80px 0;
+}
+
+.section.alt {
+  background: #0d0d0d;
+}
+
+.section h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* ====== Карточки ====== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+}
+
+.card-title {
+  color: #00e676;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-desc {
+  font-size: 16px;
+  color: #ddd;
+}
+
+/* ====== Footer ====== */
+.site-footer {
+  background: #000;
+  text-align: center;
+  padding: 30px 0;
+  margin-top: 40px;
+  color: #888;
+}
+
+/* ====== Адаптив ====== */
+@media (max-width: 768px) {
+  .hero-inner h1 {
+    font-size: 36px;
+  }
+
+  .hero-inner p {
+    font-size: 16px;
+  }
+  .main-nav {
+  margin-left: auto;      /* Отодвигает меню вправо */
+  display: flex;          /* Горизонтальное расположение */
+  align-items: center;
+  gap: 25px;              /* Расстояние между ссылками */
+}
+
+
+.main-nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+}
